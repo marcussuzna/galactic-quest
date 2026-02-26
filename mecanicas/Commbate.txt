@@ -1,0 +1,20 @@
+=== VISÃO GERAL ===
+Combate em turnos com elementos de estratégia em tempo real.
+Cada nave possui atributos básicos:
+- Escudos: Protegem a integridade da nave
+- Casco: Integridade estrutural
+- Energia: Recurso para habilidades especiais
+
+=== TIPOS DE ATAQUE ===
+1. LASERS PRIMÁRIOS
+- Dano moderado
+- Baixo consumo de energia
+- Precisão alta
+2. MÍSSEIS TÉRMICOS
+- Dano alto
+- Consumo médio de energia
+- Podem ser interceptados
+3. CANHÕES DE PLASMA
+- Dano muito alto
+- Consumo alto de energia
+- Recarga lenta

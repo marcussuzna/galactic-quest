@@ -1,0 +1,18 @@
+SISTEMA DE PROGRESSÃO DO JOGADOR
+=== SISTEMA DE XP (EXPERIÊNCIA) ===
+O jogador ganha experiência por:
+- Completar missões principais
+- Derrotar naves inimigas
+- Descobrir novos planetas
+- Realizar ações heroicas
+=== NÍVEIS E RECOMPENSAS ===
+Cada nível desbloqueia:
+- Novas habilidades da nave
+- Melhorias de atributos
+- Diálogos especiais
+- Acesso a novas áreas
+=== ÁRVORE DE HABILIDADES ===
+Três ramos principais:
+1. PILOTAGEM: Manobras evasivas, velocidade
+2. COMBATE: Dano, precisão, habilidades especiais
+3. SISTEMAS: Escudos, reparos, scanner
