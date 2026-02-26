@@ -1,0 +1,16 @@
+FACÇÕES DA GALÁXIA
+=== ALIANÇA TERRESTRE ===
+- Liderança: Conselho da Terra Unida
+- Objetivo: Preservar a paz e democracia
+- Recursos: Tecnologia diversificada
+- Fraqueza: Burocracia excessiva
+=== IMPÉRIO DRACONIANO ===
+- Liderança: Imperador Draxus
+- Objetivo: Dominar todos os recursos galácticos
+- Recursos: Força militar massiva
+- Fraqueza: Divisões internas
+=== LIGA DOS COMERCIANTES ===
+- Liderança: Grão-Mestre dos Mercadores
+- Objetivo: Lucro acima de tudo
+- Recursos: Controle das rotas comerciais
+- Alinhamento: Neutro (serve ao melhor pagador)

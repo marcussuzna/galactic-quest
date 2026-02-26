@@ -1,0 +1,20 @@
+CATÁLOGOS DE PLANETAS E LOCAIS
+=== SISTEMA SOLAR TERRESTRE ===
+1. TERRA PRIMORDIAL
+- Planeta natal da humanidade
+
+- Agora é um museu orbital
+- Missão tutorial ocorre aqui
+2. MARTE COLONIZADO
+- Colônia industrial
+- Produz naves e equipamentos
+- Controlado pela Aliança Terrestre
+=== SISTEMA DRACONIANO ===
+3. DRACONIS PRIME
+- Planeta natal dos Draconianos
+- Atmosfera tóxica para humanos
+- Fortalezas flutuantes
+4. LUA SOMBRIA
+- Base secreta draconiana
+- Local de experimentos proibidos
+- Cheio de armadilhas
