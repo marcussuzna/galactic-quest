@@ -1,0 +1,15 @@
+=== PROTAGONISTA ===
+[INSERIR NOME AQUI] - O herói/heroína jogável
+- Idade: 22 anos
+- Origem: Colônia agrícola de Nova Terra
+- Background: Ex-agricultor que se alistou na academia espacial
+- Personalidade: Determinado, curioso, com senso de justiça aguçado
+=== ALIADOS ===
+1. CAPITÃ ELARA SANTE
+- Comandante da resistência
+- Ex-oficial da frota Terrestre
+- Especialidade: Estratégia militar
+2. DR. KELTHAR
+- Cientista alienígena exilado
+- Especialista em tecnologia draconiana
+- Fornece upgrades para a nave
